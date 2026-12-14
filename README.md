@@ -120,7 +120,11 @@ An early-stage PetTech initiative I led as Team Leader, recognised with a Specia
 ## GitHub activity
 
 <div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Kethanvr&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&border_color=7F3FBF&border_radius=10" alt="Kethan's GitHub statistics" />
+<img
+  height="180em"
+  src="https://github-readme-stats.vercel.app/api?username=Kethanvr&show_icons=true&theme=tokyonight&border_color=7F3FBF&border_radius=10"
+  alt="Kethan's GitHub statistics"
+/>
   <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Kethanvr&layout=compact&theme=tokyonight&langs_count=8&border_color=7F3FBF&border_radius=10" alt="Kethan's top languages" />
 </div>
 
