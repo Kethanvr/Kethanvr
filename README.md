@@ -6,7 +6,7 @@
 
 # Hey there! 👋 I’m Kethan VR
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Full-Stack+AI+%26+DevOps+Engineer;Building+%26+Shipping+Real+Products;LLMs+%7C+Docker+%7C+Kubernetes+%7C+CI%2FCD;ISE+%40+CMRIT+Bangalore" alt="Typing SVG" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=28&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=700&lines=Product+Manager+%40+Sanghathi;Software+Engineer;Building+Production+Platforms;Former+Tvaram+Intern" alt="Typing SVG" />
 
 [![Visitors](https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FKethanvr&label=Profile%20Views&countColor=%2337d67a&style=flat&labelStyle=upper)](https://visitorbadge.io/status?path=https%3A%2F%2Fgithub.com%2FKethanvr)
 
@@ -18,18 +18,18 @@
 
 ## Who am I?
 
-I’m Kethan VR — a **Full-Stack AI & DevOps Engineer** who doesn’t just build apps, but architects, containerizes, deploys, and scales them end-to-end.
+I’m Kethan VR — a **Product Manager and Software Engineer** building academic and institutional platforms that connect real users, workflows, and data.
 
-Most devs write code. I write code, ship it on my own VPS, set up the reverse proxy, automate the CI/CD pipeline, and integrate AI that actually works in production — not just demos.
+I work across product planning, full-stack development, real-time communication, role-based systems, PWA experiences, deployment, and operational tooling. I also contribute to Sanghathi’s in-house AI model and the workflows around it.
 
 **Right now, I’m:**
 
-- 🧱 Building full-stack platforms used by thousands of students at CMRIT
-- 🤖 Working with LLMs, fine-tuning models & building AI agents
-- ⚙️ Self-hosting on DigitalOcean with Docker, Traefik & GitHub Actions pipelines
-- 🚀 Turning real-world problems into production-ready solutions
+- 🧱 Building Sanghathi’s academic mentoring and institutional workflow platform
+- 📚 Building a mobile-first Academic Material Portal with PWA and offline support
+- 🧩 Working across mentoring, feedback, conversations, notifications, attendance, and placement workflows
+- ⚙️ Self-hosting and deploying with Docker, DigitalOcean, Traefik, Cloudflare, and GitHub Actions
 
-**Philosophy:** Build with purpose. Ship with confidence. Never stop learning. And yes — debugging is literally my cardio 🕵️‍♂️
+**Philosophy:** Build with purpose. Ship with confidence. Keep learning. And yes — debugging is literally my cardio 🕵️‍♂️
 
 <br clear="both">
 
@@ -46,8 +46,6 @@ Most devs write code. I write code, ship it on my own VPS, set up the reverse pr
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=c%2B%2B&logoColor=white)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 ### 🖥️ Frontend & Full-Stack
 
@@ -61,26 +59,24 @@ Most devs write code. I write code, ship it on my own VPS, set up the reverse pr
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
+![BullMQ](https://img.shields.io/badge/BullMQ-E53935?style=for-the-badge&logo=redis&logoColor=white)
 
 ### ⚙️ DevOps & Infrastructure
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
 ![Traefik](https://img.shields.io/badge/Traefik-24A1C1?style=for-the-badge&logo=traefikproxy&logoColor=white)
-![Caddy](https://img.shields.io/badge/Caddy-1F88C0?style=for-the-badge&logo=caddy&logoColor=white)
 ![DigitalOcean](https://img.shields.io/badge/DigitalOcean-0080FF?style=for-the-badge&logo=digitalocean&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=white)
+![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
+![Coolify](https://img.shields.io/badge/Coolify-6E56CF?style=for-the-badge&logo=coolify&logoColor=white)
 
-### 🤖 AI & LLM Stack
+### 🤖 AI & Application Systems
 
-![Gemini](https://img.shields.io/badge/Gemini_API-4285F4?style=for-the-badge&logo=google&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
+![In-house AI Model](https://img.shields.io/badge/In--house_AI_Model-7C3AED?style=for-the-badge&logo=probot&logoColor=white)
+![PWA](https://img.shields.io/badge/PWA-5A0FC8?style=for-the-badge&logo=pwa&logoColor=white)
+![Socket.IO](https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socketdotio&logoColor=white)
+![ZeptoMail SMTP](https://img.shields.io/badge/ZeptoMail_SMTP-0EA5E9?style=for-the-badge&logo=minutemailer&logoColor=white)
 
 ### 🛠️ Developer Tools
 
@@ -96,29 +92,29 @@ Most devs write code. I write code, ship it on my own VPS, set up the reverse pr
 
 ## Featured Projects
 
-*Production-ready. Self-hosted. AI-powered. End-to-end.*
+*Product-focused. Production-oriented. Built for real workflows.*
 
-### 🎓 **[CMRIT Events Hub](https://cmrit-events.vercel.app)** — The “LinkedIn for Campus”
+### 🎓 **[Sanghathi](https://www.sanghathi.com/app.html)** — Connected academic mentoring
 
-A full-stack platform revolutionizing campus life — verifiable student profiles, QR-code attendance, XP leaderboards, and club dashboards. Used by thousands of students at CMRIT.
+A multi-role academic mentoring and institutional workflow platform connecting students, faculty, mentors, HODs, directors, and administrators. I contribute to product planning and engineering across mentor allocation, academic progress, attendance, meetings, feedback collection, private conversations, notifications, placement workflows, analytics, and reporting.
 
-*Next.js 16 · React 19 · Supabase · Tailwind CSS · Shadcn UI · TanStack Query*
-
------
-
-### 📚 **[Academic Material Portal](https://ise-study-material.vercel.app)** — Your study hub, simplified
-
-Replaced scattered Drive links with a unified platform for lecture notes, syllabus, and question banks. Smart previews, instant downloads, PWA offline support.
-
-*Next.js 16 · TypeScript · Tailwind CSS · Shadcn UI · Real-time Architecture*
+*React · TypeScript · Node.js · Express · MongoDB · Socket.IO · Redis · BullMQ · PWA · Docker · Traefik · Cloudflare*
 
 -----
 
-### 💊 **[MediScan](https://download-mediscan.vercel.app)** — Identify medicines from photos
+### 📚 **[Academic Material Portal](https://vtustudymaterials.cloud/)** — Your study hub, simplified
 
-Mobile-first AI web app that identifies medicines using your camera. Provides usage, dosage, side effects, chatbot support, scan history, and offline support via Gemini API.
+Replaced scattered Drive links with a mobile-first academic resource PWA for semester, subject, category, and folder navigation, file previews/downloads, admin uploads, activity tracking, and review workflows.
 
-*Next.js · Gemini API · Supabase · Tailwind CSS · PWA*
+*Next.js 16 · TypeScript · Tailwind CSS · shadcn/ui · PWA · Service Workers · Redis · Docker Compose · Traefik*
+
+-----
+
+### 🐾 **[Anivia](https://kethanvr.tech/projects/anivia)** — Product leadership and innovation
+
+An early-stage PetTech initiative I led as Team Leader, recognized with a Special Grant at FKCCI INNO MANTHAN 2026.
+
+*Product leadership · Early-stage innovation · Team coordination*
 
 -----
 
